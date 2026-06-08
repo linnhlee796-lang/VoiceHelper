@@ -1,0 +1,35 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap');
+
+:root {
+  --font-sans: 'Inter', system-ui, sans-serif;
+  
+  /* Book-like Light Brown Theme */
+  --color-background-primary: #fdfbf7; /* Parchment white */
+  --color-background-secondary: #f4ebd8; /* Light latte / book paper edge */
+  --color-background-info: #e6d5b8; /* Highlight/active state */
+  --color-background-danger: #fae3e3;
+  --color-background-warning: #fcf1d7;
+  
+  --color-text-primary: #3e2723; /* Dark brown for high readability */
+  --color-text-secondary: #5d4037;
+  --color-text-tertiary: #8d6e63;
+  --color-text-info: #784a32; /* Rich warm brown for accents/icons */
+  --color-text-danger: #c94f4f;
+  --color-text-success: #527a55;
+  --color-text-warning: #9e6f00;
+  
+  --color-border-secondary: #e4d5c0;
+  --color-border-tertiary: #d7c4a8;
+  --color-border-info: #c4a98f;
+  --color-border-danger: #eab7b7;
+  --color-border-warning: #e3d09f;
+  
+  --border-radius-md: 8px;
+  --border-radius-lg: 12px;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #f4ebd8;
+}
